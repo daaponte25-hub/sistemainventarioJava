@@ -8,7 +8,7 @@ import java.io.IOException;
 
 
 public class CorreoService {
-    private static final String API_KEY = "";
+    private static final String API_KEY = "U_API_KEY_AQUI";
     private static final String REMITENTE = "tu_correo@tudominio.com";
 
     public static void enviar(String destinatario, String asunto, String mensaje) throws IOException {
