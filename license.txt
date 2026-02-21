@@ -1,0 +1,11 @@
+Copyright (c) 2024 Daniela Aponte - UCAB
+
+Por la presente se concede permiso, de forma gratuita, a cualquier persona que obtenga una copia de este software y de los archivos de documentación asociados, para utilizar el software sin restricción, incluyendo sin limitación los derechos de usar, copiar, modificar, fusionar, publicar y distribuir copias del Software.
+
+CONDICIÓN DE COLABORACIÓN (OPCIONAL):
+Si este software le resulta de gran valor comercial o educativo, se invita al usuario a realizar una colaboración voluntaria de 5 USD (o lo que considere justo) como apoyo a la autora para continuar con su formación académica y el desarrollo de software open-source.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA, INCLUYENDO PERO NO LIMITADO A GARANTÍAS DE COMERCIABILIDAD O IDONEIDAD PARA UN PROPÓSITO PARTICULAR. EN NINGÚN CASO LOS AUTORES SERÁN RESPONSABLES DE NINGUNA RECLAMACIÓN, DAÑO U OTRA RESPONSABILIDAD.
+
+
+Binance: danielaapontecws@gmail.com
